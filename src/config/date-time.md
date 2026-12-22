@@ -47,7 +47,7 @@ To maintain accuracy of your system's clock, you can use the [Network Time
 Protocol](https://en.wikipedia.org/wiki/Network_Time_Protocol) (NTP).
 
 Void provides packages for the following NTP daemons: NTP, OpenNTPD, Chrony and
-ntpd-rs.
+Statime.
 
 Once you have installed an NTP daemon, you can [enable the
 service](../config/services/index.md#managing-services) for it, either through
@@ -83,12 +83,12 @@ NTP](https://chrony-project.org/faq.html#_how_does_chrony_compare_to_ntpd), as
 well as [a detailed feature comparison between Chrony, NTP and
 OpenNTPD](https://chrony-project.org/comparison.html).
 
-### ntpd-rs
+### Statime
 
-ntpd-rs is a full-featured NTP server and client implementation, including NTS
-support.
+Statime (formerly ntpd-rs) is a full-featured NTP server and client
+implementation, including support for NTP, NTS and CSPTP.
 
-The `ntpd-rs` package provides ntpd-rs and the `ntpd-rs` service.
+The `statime` package provides statime and the `statime` service.
 
 For further information and migration guides from other implementations, visit
-[the ntpd-rs docs](https://docs.ntpd-rs.pendulum-project.org/).
+[the statime docs](https://docs.statime.trifectatech.org/main).
